@@ -1,0 +1,53 @@
+name: bittakwa_2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  youtube_player_flutter: ^9.1.2
+  flutter_masked_text2: ^0.9.1
+  intl: ^0.20.2
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: PoppinsBold
+      fonts:
+        - asset: assets/font/poppins_bold.ttf
+    - family: PoppinsItalic
+      fonts:
+        - asset: assets/font/poppins_italic.ttf
+    - family: PoppinsLight
+      fonts:
+        - asset: assets/font/poppins_light.ttf
+    - family: PoppinsMedium
+      fonts:
+        - asset: assets/font/poppins_medium.ttf
+    - family: PoppinsRegular
+      fonts:
+        - asset: assets/font/poppins_regular.ttf
+    - family: PoppinsSemiBold
+      fonts:
+        - asset: assets/font/poppins_semi_bold.ttf
+    - family: PoppinsThin
+      fonts:
+        - asset: assets/font/poppins_thin.ttf
